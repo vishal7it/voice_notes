@@ -1,0 +1,63 @@
+# ------------------------
+# Node.js dependencies
+# ------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------
+# Build output
+# ------------------------
+dist/
+build/
+
+# ------------------------
+# Environment variables
+# ------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ------------------------
+# Logs
+# ------------------------
+logs
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ------------------------
+# OS / Editor files
+# ------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.swn
+*.swm
+.idea/
+.vscode/
+*.iml
+
+# ------------------------
+# React specific
+# ------------------------
+voice-notes-client/.env
+voice-notes-client/.env.local
+voice-notes-client/.env.development.local
+voice-notes-client/.env.test.local
+voice-notes-client/.env.production.local
+
+# ------------------------
+# Server specific
+# ------------------------
+voice-notes-server/.env
+voice-notes-server/.env.local
+voice-notes-server/.env.development.local
+voice-notes-server/.env.test.loca

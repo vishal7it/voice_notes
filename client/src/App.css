@@ -1,0 +1,10 @@
+body { font-family: system-ui, Arial, sans-serif; background:#f6f7fb; margin:0; padding:20px; }
+.container { max-width:720px; margin:0 auto; }
+.header { text-align:center; margin-bottom:20px; }
+button { padding:8px 12px; border-radius:8px; border:0; cursor:pointer; }
+.note-card { background:white; padding:14px; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,0.08); margin-bottom:12px; }
+textarea { width:100%; min-height:80px; border-radius:6px; padding:8px; border:1px solid #ddd; }
+.controls { display:flex; gap:8px; margin-top:8px; }
+.summary { margin-top:8px; background:#f3f6ff; padding:8px; border-radius:6px; }
+.start-btn { background:#0b1724; color:white; padding:12px 20px; border-radius:10px; }
+.small { font-size:0.9rem; color:#666; }
